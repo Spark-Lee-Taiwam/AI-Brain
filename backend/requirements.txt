@@ -1,0 +1,14 @@
+fastapi
+sqlmodel
+uvicorn
+watchdog
+langchain
+langchain-openai
+google-genai
+langchain-community
+chromadb
+python-multipart
+python-dotenv
+pydantic-settings
+pymupdf
+python-docx

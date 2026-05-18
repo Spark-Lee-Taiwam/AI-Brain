@@ -1,0 +1,8 @@
+{
+  "name": "AI Brain",
+  "description": "Futuristic Minimalism - Personal Work AI Brain for cognitive flow and machine precision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
